@@ -1,0 +1,21 @@
+Datos personales:
+Nombre completo: Michael Jeffrey Jordan.
+Apodo(s): «Mike», «Air Jordan», «M.J.», «His Airness», «G.O.A.T.», «Black Jesus».
+Nacimiento: Brooklyn, Nueva York Bandera de Estados Unidos Estados Unidos.
+Fecha: 17 de febrero de 1963 (62 años).
+Nacionalidad(es): Estadounidense.
+Altura: 1,98m.
+Peso: 98kg.
+
+Biografia:
+Michael Jeffrey Jordan (Brooklyn, Nueva York, 17 de febrero de 1963) es un exjugador de baloncesto estadounidense. Con 1,98 metros de altura, jugaba en 
+la posición de escolta. Es considerado por la mayoría de aficionados y especialistas como el mejor jugador de baloncesto de todos los tiempos. Se retiró 
+definitivamente a los cuarenta años en 2003 en los Washington Wizards, tras haberlo hecho en dos ocasiones anteriores, en 1993 y 1998, después de haber 
+jugado 13 temporadas en los Chicago Bulls. Ganó 6 anillos con Chicago Bulls, promediando 30,1 puntos por partido en toda su carrera deportiva, el mayor 
+promedio en la historia de la liga. También ganó 10 títulos de máximo anotador, 5 MVP de la temporada, 6 MVP de las Finales; fue nombrado en el mejor 
+quinteto de la NBA en diez ocasiones, en el defensivo nueve veces, líder en robos de balón durante tres años y un premio al mejor defensor de la temporada.
+Desde 1983, ha aparecido en la portada de la prestigiosa revista deportiva Sports Illustrated en 50 ocasiones, todo un récord, además de ser designado 
+deportista del año en 1991 y mejor atleta del siglo XX por ESPN y segundo tras Babe Ruth por Associated Press. En la actualidad es el propietario del 
+equipo 23XI Racing en la Copa NASCAR, y, desde 2010 a 2023, fue propietario de los Charlotte Hornets en la NBA. En 2021 se calculaba que su patrimonio 
+neto era de $1600 millones, fortuna que ascendió a los $3000 millones en octubre de 2023, entrando en la lista Forbes 400, siendo la primera vez 
+que un deportista profesional figura entre las personas más ricas de Estados Unidos.\n`);
